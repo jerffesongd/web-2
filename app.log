@@ -1,0 +1,1 @@
+2025-11-17T13:51:07.152-03:00  WARN 19604 --- [atividade] [jdbc-h2:housekeeper] com.zaxxer.hikari.pool.HikariPool        : jdbc-h2 - Thread starvation or clock leap detected (housekeeper delta=22h11m58s155ms896µs900ns).

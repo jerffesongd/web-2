@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulário Notícia</title>
+</head>
+<body>
+<h2>Formulário de Notícia</h2>
+
+<form th:action="@{salvar}" th:object="${noticia}" method="post">
+
+    <label>ID:</label>
+    <input type="text" th:field="*{id}" readonly /><br/><br/>
+
+    <label>Título:</label>
+    <input type="text" th:field="*{titulo}" /><br/><br/>
+
+    <label>Situação:</label>
+
+    <select th:field="*{situacao}">
+        <option th:each="s : ${T(br.ufrb.imd.web2.atividade.Situacao).values()}"
+                th:value="${s}"
+                th:text="${s.descricao}">
+        </option>
+    </select>
+
+
+
+    <br/><br/>
+
+    <button type="submit">Salvar</button>
+</form>
+
+</body>
+</html>
