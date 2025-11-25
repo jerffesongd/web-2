@@ -12,7 +12,6 @@ import java.util.Set;
 @Entity
 @Table(name = "usuario")
 public class Usuario implements UserDetails {
-
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
@@ -29,7 +28,6 @@ public class Usuario implements UserDetails {
             inverseJoinColumns = @JoinColumn(name = "permissao_id")
     )
     private Set<Permissao> permissoes;
-
 
     public Long getId() {
         return id;

@@ -1,5 +1,6 @@
 package br.ufrb.imd.web2.atividade.model;
 
+
 import jakarta.persistence.*;
 
 @Entity
